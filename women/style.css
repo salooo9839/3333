@@ -1,0 +1,83 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.header{
+  display: flex;
+  /* background-color: antiquewhite; */
+  justify-content: space-around;
+  align-items: center;
+  padding: 7px;
+  color: rgb(41, 192, 192);
+  width: 100%;
+  /* position: sticky;
+  top: 0; */
+  
+   
+    
+}
+.h12{
+    background-color: antiquewhite;
+    /* margin-top: 20px; */
+    text-align: center;
+    border: 2px solid;
+}
+.topsection{
+  background-image: url(../img/Beige\ Fashion\ Clothing\ Outfit\ Sale\ Promotion.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+   backdrop-filter: blur(10px);
+   height: 700px;
+}
+
+.navitem ul{
+display: flex;
+list-style: none;
+gap: 100px;
+align-items: center;
+color: aliceblue;
+
+}
+.navitem > ul > li > a {
+  text-decoration: none;
+  color: rgb(39, 14, 14);
+  list-style: none;
+  text-transform: uppercase;
+  
+}
+
+.rightButtons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: rgb(210, 204, 78);
+  padding: 10px 20px;
+  
+ 
+}
+.rightButtons img {
+  border: 2px solid rgba(177, 98, 98, 0.967);
+  height: 30px;
+  width: 30px;
+}
+.rightButtons button {
+  padding: 7px 15px;
+  background-color: rgba(197, 183, 183, 0.208);
+  color: white;
+  border-radius: 10px;
+  border: 1px solid white;
+  cursor: pointer;
+}
+.position{
+  position: fixed;
+  right: 50px;
+  bottom: 30px;
+  cursor: pointer;
+ /* position: relative; */
+}
+
+
+
+/* blog card */
+
